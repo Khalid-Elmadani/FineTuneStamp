@@ -1,0 +1,10 @@
+# conda env create -f environment.yml   (then: conda activate finetunestamp)
+name: finetunestamp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - -r requirements.txt
