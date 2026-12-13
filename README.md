@@ -299,16 +299,6 @@ Before fine-tuning, every selector is detected at TPR ≥ 0.998, and perplexity 
 - **Seeds and scale.** All results use one fine-tuning seed (42) and 500 prompts per setting.
 - **Code from OpenStamp.** `collect_hidden_pairs.py` copies the prefix-batching code of OpenStamp's `scripts/generate_hidden_states.py` (MIT License; its notice is in `LICENSE`), so that `h_ft` is computed exactly like `h_0`.
 
-## Citation
-
-```bibtex
-@misc{elmadani2026finetunestamp,
-  title  = {FineTuneStamp: Towards Fine-Tuning-Robust Watermarks for Open-Weight Language Models},
-  author = {Elmadani, Khalid N.},
-  year   = {2026}
-}
-```
-
 ## License
 
 The code is released under the [MIT License](LICENSE). The datasets and models it downloads keep their own licenses and terms of use (Llama 2 Community License, StarCoderData terms, C4/ODC-BY, etc.).
